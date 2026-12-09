@@ -1,9 +1,7 @@
 local wezterm = require("wezterm")
-local config = {}
+local config = wezterm.config_builder()
 
-if wezterm.config_builder then
-	config = wezterm.config_builder()
-end
+config.front_end = "Software"
 
 wezterm.on("gui-startup", function(cmd)
 	local tab, pane, window = wezterm.mux.spawn_window(cmd or {})
@@ -53,7 +51,5 @@ config.window_background_opacity = 1
 config.color_scheme = "Grayscale Dark (base16)"
 
 config.default_prog = { "tmux" }
-
-config.front_end = "WebGpu"
 
 return config
