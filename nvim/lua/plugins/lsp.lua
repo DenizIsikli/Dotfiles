@@ -98,6 +98,12 @@ return {
 			capabilities = capabilities,
 		})
 
+		vim.lsp.config("clangd", {
+			init_options = {
+				fallbackFlags = { "-std=c++23" },
+			},
+		})
+
 		vim.lsp.enable(servers)
 
 		local lsp_group = vim.api.nvim_create_augroup("UserLspAttach", { clear = true })
