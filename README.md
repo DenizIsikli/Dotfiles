@@ -10,8 +10,6 @@ A personal collection of configuration files for Neovim, WezTerm, Tmux, and a De
 
 #### Configurations (-L 1)
 
-- `alacritty/`: Configuration files for Alacritty across Linux, Windows, and WSL
-- `autohotkey/`: AutoHotkey scripts for symbols in Alacritty and WSL
 - `bashrc/`: Bash configuration files
 - `debian/`: Debian setup and the Mono GNOME theme
 - `firefox/`: Firefox configuration and customization
@@ -27,7 +25,7 @@ A personal collection of configuration files for Neovim, WezTerm, Tmux, and a De
 - `debian/README.md`: Packages, NVIDIA driver, and symlinks for a fresh Debian install
 - `debian/Mono/`: Black and white GNOME Shell theme and GTK4 color overrides
 - `nvim/CustomKeymaps.md`: Overview of custom Neovim keymaps
-- `nvim/alpha-dashboard.lua`: ASCII art collection for alpha-nvim
+- `nvim/alpha-dashboard/alpha-dashboard.lua`: ASCII art collection for alpha-nvim
 - `NeovimCheatsheet.md`: Curated list of shortcuts and commands for efficient Neovim usage
 - `TmuxCheatsheet.md`: Curated list of shortcuts and commands for efficient Tmux usage
 - `firefox/themes/amoled/`: AMOLED color scheme for Firefox with minor tweaks
